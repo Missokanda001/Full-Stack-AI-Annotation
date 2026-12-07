@@ -1,0 +1,35 @@
+# Node.js dependencies
+node_modules/
+
+# JavaScript build outputs
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# AI model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Operating system files
+.DS_Store
+Thumbs.db
