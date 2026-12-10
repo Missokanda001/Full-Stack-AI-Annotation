@@ -1,0 +1,26 @@
+import { Schema } from "mongoose";
+import type { WeatherInterface } from "./interface";
+
+export const WeatherSchema = new Schema<WeatherInterface>({
+  zip: {
+    type: String,
+    required: true,
+    unique: true,
+  },
+  weather: {
+    type: String,
+    required: true,
+  },
+  tempC: {
+    type: String,
+    required: true,
+  },
+  tempF: {
+    type: String,
+    required: true,
+  },
+  friends: {
+    type: [String],
+    default: [],
+  },
+});
