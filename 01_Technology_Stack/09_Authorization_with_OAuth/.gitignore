@@ -1,0 +1,33 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and tokens
+secrets/
+credentials/
+credentials.json
+tokens.json
+*.secret
+*.pem
+*.key
+
+# Local configuration
+config.local.json
+
+# Logs and raw HTTP responses
+*.log
+logs/
+responses/
+raw-response*
+token-response*
+
+# Dependencies and generated files
+node_modules/
+.next/
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
