@@ -1,0 +1,13 @@
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: sample-node-compose
+
+    ports:
+      - "3000:3000"
+
+    restart: unless-stopped
