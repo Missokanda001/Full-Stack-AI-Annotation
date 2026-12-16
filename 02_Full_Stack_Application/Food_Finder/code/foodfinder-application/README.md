@@ -34,60 +34,10 @@ The application follows a modular architecture:
 - **Backend:** Next.js API routes and GraphQL integration.
 - **Database:** MongoDB with Mongoose models, schemas and services.
 - **Email:** Nodemailer-based email delivery.
-- **Testing:** Jest and React Testing Library.
+ **Testing:** Jest and React Testing Library.
+│
 
-## 4. Project Structure
-
-```text
-foodfinder-application/
-│
-├── __tests__/
-│
-├── components/
-│   ├── button/
-│   ├── header/
-│   ├── layout/
-│   ├── location-details/
-│   ├── locations-list/
-│   └── locations-list-item/
-│
-├── graphql/
-│   └── locations/
-│
-├── lib/
-│   └── email/
-│
-├── middleware/
-│   ├── auth-guard.ts
-│   └── db-connect.ts
-│
-├── mongoose/
-│   ├── locations/
-│   └── users/
-│
-├── pages/
-│   ├── api/
-│   │   ├── auth/
-│   │   ├── graphql.ts
-│   │   └── test-middleware.ts
-│   ├── auth/
-│   ├── list/
-│   ├── location/
-│   └── index.tsx
-│
-├── public/
-├── styles/
-│
-├── .env.local
-├── .gitignore
-├── jest.config.js
-├── next.config.js
-├── package.json
-├── package-lock.json
-└── tsconfig.json
-```
-
-## 5. Authentication and User Management
+## 4. Authentication and User Management
 
 The application includes:
 
@@ -100,7 +50,7 @@ The application includes:
 - Secure password reset using email-based reset tokens.
 - Authentication middleware and protected routes.
 
-### Authentication API Routes
+ 5 ## Authentication API Routes
 
 ```text
 /api/auth/register
@@ -151,38 +101,9 @@ Configure the variables according to your MongoDB deployment and selected email 
 
 For Docker-based development, use the MongoDB service hostname when connecting from another container. For local execution, use the appropriate localhost address and published database port.
 
-**Important:** Never commit `.env.local`, passwords, OAuth secrets or other credentials to GitHub.
 
-## 8. Installation and Setup
 
-### Prerequisites
-
-- Node.js and npm.
-- MongoDB instance.
-- Git.
-- Docker and Docker Compose (for containerized development).
-
-### Install dependencies
-
-```bash
-npm ci
-```
-
-### Configure environment variables
-
-Create `.env.local` and provide the required configuration.
-
-### Start the development server
-
-```bash
-npm run dev
-```
-
-Open:
-
-http://localhost:3000
-
-## 9. Available Commands
+## 8. Available Commands
 
 | Command | Description |
 |---|---|
@@ -193,31 +114,8 @@ http://localhost:3000
 | `npm test` | Run Jest tests |
 | `npm run testWatch` | Run tests in watch mode |
 
-## 10. Testing
 
-Jest is configured for application testing.
-
-The project includes tests for selected UI components and authentication-related functionality.
-
-Run:
-
-```bash
-npm test
-```
-
-Run linting:
-
-```bash
-npm run lint
-```
-
-Build the application:
-
-```bash
-npm run build
-```
-
-## 11. Development Progress
+## 9. Development Progress
 
 The following functionality has been implemented in the current project:
 
@@ -236,7 +134,7 @@ The following functionality has been implemented in the current project:
 - [ ] Complete verification of middleware implementation and database services.
 - [ ] Further integration and testing of the complete application.
 
-## 12. Future Development
+## 10. Future Development
 
 Further development will focus on:
 
@@ -249,7 +147,3 @@ Further development will focus on:
 
 ---
 
-**Project:** Food Finder Application
-**Version:** 1.0.0
-**Framework:** Next.js 13.1.1
-**Repository:** Full-Stack-AI-Annotation
