@@ -3,6 +3,17 @@ import { useSession } from "next-auth/react";
 import Header from "components/header";
 
 jest.mock("next-auth/react");
+
+jest.mock("next/router", () => ({
+    useRouter: () => ({
+        pathname: "/",
+        route: "/",
+        asPath: "/",
+        query: {},
+        push: jest.fn(),
+    }),
+}));
+
 describe("The Header component", () => {
     it("renders unchanged when logged out", async () => {
         (useSession as jest.Mock).mockReturnValueOnce({
