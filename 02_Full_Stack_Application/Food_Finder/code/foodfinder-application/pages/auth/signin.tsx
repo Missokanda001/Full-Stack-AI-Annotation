@@ -154,7 +154,7 @@ export default function SignIn() {
                 </div>
 
                 <p>
-                    Don't have an account?{" "}
+                    Don&apos;t have an account?{" "}
                     <Link href="/auth/register">
                         Create an account
                     </Link>
